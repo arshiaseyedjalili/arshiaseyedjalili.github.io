@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" role="img" aria-label="arshiaseyedjalili-github-io 2026 semantic architectural logotype">
+  <defs>
+    <linearGradient id="bg-arshiaseyedjalili-github-io" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#0E0E12"/>
+    </linearGradient>
+    <linearGradient id="gold-arshiaseyedjalili-github-io" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="48%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#92660A"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="240" fill="url(#bg-arshiaseyedjalili-github-io)"/>
+  
+  <g transform="translate(56, 60)">
+    
+        <!-- Subtle golden zenith illumination behind monolith -->
+        <polygon points="48,4 72,4 88,110 32,110" fill="url(#gold-arshiaseyedjalili-github-io)" opacity="0.1"/>
+        <!-- Back interlocking orbital rings -->
+        <ellipse cx="60" cy="64" rx="52" ry="18" transform="rotate(-22 60 64)" fill="none" stroke="url(#gold-arshiaseyedjalili-github-io)" stroke-width="2.4" stroke-opacity="0.5"/>
+        <ellipse cx="60" cy="64" rx="52" ry="18" transform="rotate(22 60 64)" fill="none" stroke="#F5F4F0" stroke-width="1.6" stroke-opacity="0.28"/>
+        <!-- Chiseled 3D architectural A-monolith (two faceted obsidian/ivory slabs) -->
+        <polygon points="57,10 60,10 42,106 24,106" fill="#F5F4F0"/>
+        <polygon points="63,10 60,10 78,106 96,106" fill="#F5F4F0" opacity="0.82"/>
+        <!-- Negative-space illuminated portal core & golden architectural threshold -->
+        <polygon points="60,34 73,94 47,94" fill="#09090B"/>
+        <polygon points="60,44 69,86 51,86" fill="url(#gold-arshiaseyedjalili-github-io)" opacity="0.22"/>
+        <polygon points="60,44 63,86 57,86" fill="url(#gold-arshiaseyedjalili-github-io)"/>
+        <rect x="49" y="84" width="22" height="5" fill="url(#gold-arshiaseyedjalili-github-io)"/>
+        <!-- Foreground sweeping twin satin-gold orbital arcs -->
+        <path d="M 10 78 C 28 96 92 84 110 50 C 96 76 32 88 14 70 Z" fill="url(#gold-arshiaseyedjalili-github-io)"/>
+        <path d="M 110 78 C 92 96 28 84 10 50 C 24 76 88 88 106 70 Z" fill="url(#gold-arshiaseyedjalili-github-io)" opacity="0.72"/>
+  </g>
+  <g transform="translate(216, 0)">
+    
+        <text x="0" y="108" fill="#F5F4F0" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="600" letter-spacing="5.5">ARSHIA</text>
+        <text x="0" y="154" fill="url(#gold-arshiaseyedjalili-github-io)" font-family="'Bricolage Grotesque', sans-serif" font-size="38" font-weight="600" letter-spacing="7.5">3D WORLD</text>
+        <line x1="0" y1="168" x2="118" y2="168" stroke="url(#gold-arshiaseyedjalili-github-io)" stroke-width="2.4"/>
+        <line x1="128" y1="168" x2="424" y2="168" stroke="#F5F4F0" stroke-opacity="0.18" stroke-width="1"/>
+        <text x="0" y="190" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="10.5" letter-spacing="2.1">SPATIAL 3D PORTFOLIO · ARSHIASEYEDJALILI.GITHUB.IO</text>
+  </g>
+</svg>
